@@ -1,0 +1,33 @@
+# Qwen 知识库训练系统依赖
+
+# 核心依赖
+transformers>=4.35.0
+torch>=2.0.0
+datasets>=2.14.0
+accelerate>=0.24.0
+peft>=0.7.0
+bitsandbytes>=0.41.0
+
+# 文档解析
+pymupdf>=1.23.0  # PDF 解析
+python-docx>=1.0.0  # DOCX 解析
+
+# vLLM 推理引擎
+vllm>=0.2.0
+
+# OpenAI API 客户端（用于与 vLLM 服务器通信）
+openai>=1.0.0
+
+# 其他工具
+sentencepiece>=0.1.99  # Qwen 分词器依赖
+protobuf>=3.20.0
+einops>=0.7.0
+
+# RAG 增强功能
+faiss-cpu>=1.7.4
+sentence-transformers>=2.2.2
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-community>=0.0.10
+langchain-text-splitters>=0.0.1
+streamlit>=1.30.0

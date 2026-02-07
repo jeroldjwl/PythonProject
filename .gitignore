@@ -1,0 +1,8 @@
+/outputs/
+/local_qwen_model/
+/fine-tuned-product-model/
+.venv/
+.idea/
+*.pem
+*.key
+/model_cache/
